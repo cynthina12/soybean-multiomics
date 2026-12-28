@@ -1,0 +1,26 @@
+数据项,原始来源,版本、登录号或文件名,数据入口,文献或数据 DOI,署名及加工信息
+参考基因与 GO 注释,SoyBase / LegumeInfo,"Wm82.gnm4.ann1.T8TQ · gene_models_main.bed.gz, info_annot.txt.gz",https://data.soybase.org/Glycine/max/annotations/Wm82.gnm4.ann1.T8TQ/,https://doi.org/10.1111/tpj.14500,"Valliyodan et al., 2019"
+坐标映射,SoyBase / LegumeInfo,Wm82.gnm2.ann1.RVB6 · gene_models_main.bed.gz,https://data.soybase.org/Glycine/max/annotations/Wm82.gnm2.ann1.RVB6/,https://doi.org/10.1093/genetics/iyag020,"Campbell et al., 2026"
+GRIN50K,USDA-ARS / SoyBase,glyma.Wm82.gnm4.div.Song_Hyten_2015.vcf.gz,https://data.soybase.org/Glycine/max/diversity/Wm82.gnm4.div.Song_Hyten_2015/,https://doi.org/10.1534/g3.115.019000,"Song et al., 2015"
+GRIN 表型 · FLOWERDATE,USDA-ARS GRIN-Global,SOYBEAN 51010,https://npgsweb.ars-grin.gov/gringlobal/descriptordetail?id=51010,,USDA National Plant Germplasm System
+GRIN 表型 · MATDATE,USDA-ARS GRIN-Global,SOYBEAN 51011,https://npgsweb.ars-grin.gov/gringlobal/descriptordetail?id=51011,,USDA National Plant Germplasm System
+GRIN 表型 · HEIGHT,USDA-ARS GRIN-Global,SOYBEAN 51009,https://npgsweb.ars-grin.gov/gringlobal/descriptordetail?id=51009,,USDA National Plant Germplasm System
+GRIN 表型 · SEEDWEIGHT,USDA-ARS GRIN-Global,SOYBEAN 51015,https://npgsweb.ars-grin.gov/gringlobal/descriptordetail?id=51015,,USDA National Plant Germplasm System
+GRIN 表型 · YIELD,USDA-ARS GRIN-Global,SOYBEAN 51020,https://npgsweb.ars-grin.gov/gringlobal/descriptordetail?id=51020,,USDA National Plant Germplasm System
+GRIN 表型 · PROTEIN,USDA-ARS GRIN-Global,SOYBEAN 51016,https://npgsweb.ars-grin.gov/gringlobal/descriptordetail?id=51016,,USDA National Plant Germplasm System
+GRIN 表型 · OIL,USDA-ARS GRIN-Global,SOYBEAN 51019,https://npgsweb.ars-grin.gov/gringlobal/descriptordetail?id=51019,,USDA National Plant Germplasm System
+GRIN 表型 · OLEIC,USDA-ARS GRIN-Global,SOYBEAN 51068,https://npgsweb.ars-grin.gov/gringlobal/descriptordetail?id=51068,,USDA National Plant Germplasm System
+SoyNAM6K,SoyBase,SoyNAM_parents_and_progeny_4312_SNP_genotypes_Wm82.a2.tsv.gz,https://legacy.soybase.org/SoyNAM/,https://doi.org/10.3835/plantgenome2016.10.0109,"Song et al., 2017"
+SoyNAM29K,SoyBase,imputed_5176RILs_29kSNPs_01.txt.gz,https://legacy.soybase.org/SoyNAM/,https://doi.org/10.1007/s00122-022-04070-7,"Chen et al., 2022"
+SoyNAM423K,SoyBase,imputed_5176RILs_423kSNPs_01.txt.gz,https://legacy.soybase.org/SoyNAM/,https://doi.org/10.1007/s00122-022-04070-7,"Chen et al., 2022"
+SoyNAM 表型,SoyBase,SoyNAM_all_familes_phenotype_data.tsv.gz,https://legacy.soybase.org/SoyNAM/,https://doi.org/10.1534/g3.118.200332,"Diers et al., 2018"
+试验地,SoyBase,SoyNAM fields,https://legacy.soybase.org/SoyNAM/SoyNAMfields.php,https://doi.org/10.1534/g3.118.200332,"Diers et al., 2018"
+气象,Copernicus ERA5 / Open-Meteo,ERA5 · 2011–2013 · 5–9 月,https://open-meteo.com/en/docs/historical-weather-api,https://doi.org/10.1002/qj.3803,"ERA5, Hersbach et al., 2020. Weather data by Open-Meteo, CC BY 4.0. 含逐日记录及生育季汇总。"
+GmHapMap,SoyBase,"NonSynSNPs.vcf.gz, haplotypes_by_gene.tsv.gz, AccessionTable.txt.gz",https://legacy.soybase.org/projects/SoyBase.C2020.01.php,https://doi.org/10.1111/pbi.13466,"Torkamaneh et al., 2021"
+组织转录组,JGI / SoyBase,PRJNA372533 · Wm82.gnm4.ann1.expr.Wm82.Sreedasyam_Plott_2023,https://data.soybase.org/Glycine/max/expression/Wm82.gnm4.ann1.expr.Wm82.Sreedasyam_Plott_2023/,https://doi.org/10.46936/10.25585/60000843,JGI Flagship Plant Gene Atlas
+单细胞表达与染色质可及性,NCBI GEO,GSE270392 · RNA_gene_cellstate_counts 和 ACR_4cpm_cellstates_counts,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE270392,https://doi.org/10.1016/j.cell.2024.10.050,"Zhang et al., 2025"
+转录调控,SoyTFbase,soybean_GRN.txt · SoyDAP,http://abc.soytfbase.cn:5000/download,https://doi.org/10.1186/s13059-024-03454-w,"Jiao et al., 2024"
+CG 甲基化,SoyTFbase,W82_leaf_CG_level.bw,http://abc.soytfbase.cn:5000/static/data/bw_file/W82_leaf_CG_level.bw,https://doi.org/10.1186/s13059-024-03454-w,"SoyTFbase, Williams 82"
+蛋白质互作,STRING,v12.5 · 3847.protein.physical.links.detailed 及 full,https://string-db.org/cgi/download.pl?species_text=Glycine+max,https://doi.org/10.1093/nar/gkae1113,"Szklarczyk et al., 2025. CC BY 4.0. 按基因整合物理互作证据。"
+通路成员,Plant Reactome,Glycine max · R-GMA,https://plantreactome.gramene.org/download/current/,https://doi.org/10.1093/nar/gkad1052,"Gupta et al., 2024"
+功能分类,Gene Ontology / SoyBase,Wm82.a4.v1 · GO ID,https://geneontology.org/docs/download-ontology/,,Gene Ontology Consortium
